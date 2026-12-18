@@ -10,7 +10,7 @@ Built with [Astro](https://astro.build) as a static site and deployed with GitHu
 Requires Node.js 22 or newer.
 
 ```bash
-npm install       # generates package-lock.json
+npm install       # install dependencies from package-lock.json
 npm run dev       # local dev server at http://localhost:4321
 npm run check     # Astro + TypeScript checks
 npm run build     # production build into dist/
@@ -31,13 +31,9 @@ src/styles/        global.css
 
 Pushing to `main` runs `.github/workflows/deploy.yml`:
 
-1. Installs dependencies and checks the project.
+1. Installs dependencies with `npm ci` (cached between runs) and checks the project.
 2. Builds the site.
 3. Publishes it to GitHub Pages.
-
-CI runs `npm install` because the repository does not track a lockfile yet. After your
-first local `npm install`, commit `package-lock.json` and you can switch the workflow
-step to `npm ci`.
 
 By default CI builds a **staging** copy on the project URL
 (`https://bownie.github.io/tulipesque_website/`), so `astro.config.mjs` sets the
