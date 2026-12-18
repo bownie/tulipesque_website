@@ -20,12 +20,24 @@ npm run preview   # preview the built site
 ## Structure
 
 ```
-public/            static files (favicon, CNAME)
+public/            static files (favicon, og.png / og.svg share card, CNAME)
+scripts/           generate-og.mjs — renders public/og.png from public/og.svg
 src/layouts/       HTML document shell and SEO meta
 src/pages/         index.astro — the single landing page
 src/styles/        global.css
 .github/workflows/ GitHub Pages build and deploy
 ```
+
+## Social share card
+
+The 1200×630 Open Graph / Twitter card lives at `public/og.png`. It is rendered from
+`public/og.svg`. To change the card, edit the SVG and run:
+
+```bash
+node scripts/generate-og.mjs
+```
+
+Commit both `public/og.svg` and the regenerated `public/og.png`.
 
 ## Deployment
 
@@ -37,7 +49,8 @@ Pushing to `main` runs `.github/workflows/deploy.yml`:
 
 By default CI builds a **staging** copy on the project URL
 (`https://bownie.github.io/tulipesque_website/`), so `astro.config.mjs` sets the
-matching `base` path and the workflow removes `dist/CNAME`.
+matching `base` path and the workflow removes `dist/CNAME`. The repository variable
+`SITE_MODE=production` is set, so the live deploy targets `https://tulipesque.com/`.
 
 ### Going live on tulipesque.com
 
