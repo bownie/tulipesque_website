@@ -34,20 +34,20 @@
       <path d="M32 56c-7 0-12-4-14-11 7 1 11 4 14 11Z" fill="#8fae86"/>
     </g>
   </g>
-  <text x="140" y="108" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif" font-size="42" font-weight="600" fill="#1b2320" letter-spacing="-0.5">Tulipesque</text>
-  <text x="768" y="102" text-anchor="end" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#4b5752" letter-spacing="2.4">TULIPESQUE VOF</text>
+  <text x="140" y="108" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, DejaVu Serif, Georgia, serif" font-size="40" font-weight="600" fill="#1b2320" letter-spacing="-0.5">Tulipesque</text>
+  <text x="792" y="102" text-anchor="end" font-family="'Helvetica Neue', DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b5752" letter-spacing="2.2">TULIPESQUE VOF</text>
 
   <!-- eyebrow -->
-  <text x="72" y="232" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#b83a34" letter-spacing="2.4">A DUTCH COMPANY WITH A BRITISH HEART</text>
+  <text x="72" y="230" font-family="'Helvetica Neue', DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#b83a34" letter-spacing="2.2">A DUTCH COMPANY WITH A BRITISH HEART</text>
 
   <!-- headline -->
-  <text x="72" y="326" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif" font-size="76" font-weight="600" fill="#1b2320" letter-spacing="-1.5">Museum consulting</text>
-  <text x="72" y="408" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif" font-size="76" font-weight="600" fill="#1b2320" letter-spacing="-1.5">and cloud</text>
-  <text x="72" y="490" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif" font-size="76" font-weight="600" fill="#b83a34" letter-spacing="-1.5">infrastructure.</text>
+  <text x="72" y="322" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, DejaVu Serif, Georgia, serif" font-size="66" font-weight="600" fill="#1b2320" letter-spacing="-1.2">Museum consulting</text>
+  <text x="72" y="398" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, DejaVu Serif, Georgia, serif" font-size="66" font-weight="600" fill="#1b2320" letter-spacing="-1.2">and cloud</text>
+  <text x="72" y="474" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, DejaVu Serif, Georgia, serif" font-size="66" font-weight="600" fill="#b83a34" letter-spacing="-1.2">infrastructure.</text>
 
   <!-- bottom line -->
-  <rect x="72" y="528" width="72" height="3" fill="#b83a34"/>
-  <text x="72" y="570" font-family="'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#4b5752">Two practices. One partnership.</text>
+  <rect x="72" y="516" width="72" height="3" fill="#b83a34"/>
+  <text x="72" y="562" font-family="'Helvetica Neue', DejaVu Sans, Arial, sans-serif" font-size="20" fill="#4b5752">Two practices. One partnership.</text>
 
   <!-- right panel: tulip emblem -->
   <circle cx="1020" cy="148" r="102" fill="#24302c"/>
@@ -59,15 +59,15 @@
   </g>
 
   <!-- right panel: practices -->
-  <line x1="896" y1="288" x2="1144" y2="288" stroke="#faf6ef" stroke-opacity="0.16" stroke-width="1"/>
-  <text x="896" y="328" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#f0b3ac" letter-spacing="2.2">MUSEUM CONSULTING</text>
-  <text x="896" y="366" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif" font-size="30" font-weight="600" fill="#faf6ef">Claire Bown</text>
-  <text x="896" y="394" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#faf6ef" fill-opacity="0.7">Thinking Museum</text>
+  <line x1="890" y1="288" x2="1150" y2="288" stroke="#faf6ef" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="890" y="326" font-family="'Helvetica Neue', DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0b3ac" letter-spacing="2">MUSEUM CONSULTING</text>
+  <text x="890" y="364" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, DejaVu Serif, Georgia, serif" font-size="26" font-weight="600" fill="#faf6ef">Claire Bown</text>
+  <text x="890" y="392" font-family="'Helvetica Neue', DejaVu Sans, Arial, sans-serif" font-size="16" fill="#faf6ef" fill-opacity="0.7">Thinking Museum</text>
 
-  <line x1="896" y1="426" x2="1144" y2="426" stroke="#faf6ef" stroke-opacity="0.16" stroke-width="1"/>
-  <text x="896" y="466" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#f0b3ac" letter-spacing="2.2">CLOUD INFRASTRUCTURE</text>
-  <text x="896" y="504" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif" font-size="30" font-weight="600" fill="#faf6ef">Richard W. Bown</text>
-  <text x="896" y="532" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#faf6ef" fill-opacity="0.7">Platform &amp; DevOps</text>
+  <line x1="890" y1="424" x2="1150" y2="424" stroke="#faf6ef" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="890" y="462" font-family="'Helvetica Neue', DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0b3ac" letter-spacing="2">CLOUD INFRASTRUCTURE</text>
+  <text x="890" y="500" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, DejaVu Serif, Georgia, serif" font-size="25" font-weight="600" fill="#faf6ef">Richard W. Bown</text>
+  <text x="890" y="528" font-family="'Helvetica Neue', DejaVu Sans, Arial, sans-serif" font-size="16" fill="#faf6ef" fill-opacity="0.7">Platform &amp; DevOps</text>
 
-  <text x="896" y="592" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#faf6ef" fill-opacity="0.85" letter-spacing="0.6">tulipesque.com</text>
+  <text x="890" y="588" font-family="'Helvetica Neue', DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#faf6ef" fill-opacity="0.85" letter-spacing="0.6">tulipesque.com</text>
 </svg>
