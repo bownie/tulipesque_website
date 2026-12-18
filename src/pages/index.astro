@@ -1,0 +1,355 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const title = "Tulipesque — Museum consulting & cloud infrastructure";
+const description =
+  "Tulipesque VOF is the Dutch company of Claire Bown and Richard W. Bown: museum consulting and training, and cloud infrastructure and DevOps.";
+
+const values = [
+  {
+    name: "Collaboration",
+    text: "Open, collaborative relationships with our clients and partners."
+  },
+  {
+    name: "Transparency",
+    text: "Clear and honest communication in every interaction."
+  },
+  {
+    name: "Continuous learning",
+    text: "A culture of curiosity, always seeking new knowledge."
+  },
+  {
+    name: "Respect",
+    text: "Diverse perspectives and an inclusive environment."
+  },
+  {
+    name: "Innovation",
+    text: "New ideas and technologies that push what is possible."
+  },
+  {
+    name: "Flexibility",
+    text: "Every client and project is unique, so we adapt our approach."
+  }
+];
+
+const museumServices = [
+  {
+    title: "Training & workshops",
+    text: "The Thinking Museum® Approach, slow looking and facilitation skills for museum teams and guides."
+  },
+  {
+    title: "Consulting",
+    text: "Programme development, exhibition interpretation and educational content creation."
+  },
+  {
+    title: "Speaking",
+    text: "Interactive keynotes, workshops and slow looking interludes for conferences and events."
+  }
+];
+
+const cloudServices = [
+  {
+    title: "Platform & DevOps",
+    text: "Infrastructure as code, CI/CD pipelines, Kubernetes and container platforms."
+  },
+  {
+    title: "Cloud estates",
+    text: "Hands-on work across AWS, Azure, private cloud, HPC and hybrid environments."
+  },
+  {
+    title: "Reliability & security",
+    text: "Automation, security patching and delivery that stays dependable."
+  },
+  {
+    title: "Interim leadership",
+    text: "Engineering management and product ownership when you need it."
+  }
+];
+---
+
+<BaseLayout title={title} description={description}>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Tulipesque home">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path
+            d="M32 41c-9 0-16-7-16-16V13c6 0 12 4 16 10 4-6 10-10 16-10v12c0 9-7 16-16 16Z"
+            fill="currentColor"></path>
+          <path
+            d="M32 41v15"
+            stroke="currentColor"
+            stroke-width="3"
+            stroke-linecap="round"
+            opacity="0.55"></path>
+          <path d="M32 56c-7 0-12-4-14-11 7 1 11 4 14 11Z" fill="currentColor" opacity="0.45"
+          ></path>
+        </svg>
+        <span class="brand-name">Tulipesque</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#practices">Expertise</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Tulipesque VOF · A Dutch company with a British heart</p>
+          <h1>Museum consulting and cloud infrastructure, under one roof.</h1>
+          <p class="lead">
+            Tulipesque is the company of Claire Bown and Richard W. Bown. We help museums
+            create engaging experiences for their visitors, and help organisations build
+            reliable cloud platforms.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#practices">Explore our expertise</a>
+            <a class="button button-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 120 160" class="hero-tulip">
+            <path
+              d="M60 96c-22 0-40-18-40-40V18c15 0 30 10 40 25 10-15 25-25 40-25v38c0 22-18 40-40 40Z"
+              fill="currentColor"></path>
+            <path
+              d="M60 96v52"
+              stroke="currentColor"
+              stroke-width="5"
+              stroke-linecap="round"
+              opacity="0.5"></path>
+            <path
+              d="M60 148c-17 0-30-10-35-27 17 2 28 10 35 27Z"
+              fill="currentColor"
+              opacity="0.4"></path>
+            <path
+              d="M60 148c17 0 30-10 35-27-17 2-28 10-35 27Z"
+              fill="currentColor"
+              opacity="0.3"></path>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section practices" id="practices">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">What we do</p>
+          <h2>Two practices. One standard of care.</h2>
+          <p class="section-lead">
+            Our work spans culture and technology. Each practice is led by one of us, with
+            the same care and directness you would expect from a small partnership.
+          </p>
+        </div>
+
+        <div class="practice-grid">
+          <article class="practice-card practice-museum">
+            <div class="practice-top">
+              <span class="practice-tag">For museums, galleries and cultural organisations</span>
+              <svg class="practice-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <path
+                  d="M4 13 16 5l12 8M7 13v11M13 13v11M19 13v11M25 13v11M4 26h24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"></path>
+              </svg>
+            </div>
+            <h3>Museum consulting</h3>
+            <p class="practice-byline">Claire Bown · Thinking Museum</p>
+            <p class="practice-copy">
+              Claire helps museums, galleries and cultural organisations create
+              participatory experiences that invite visitors to look closely, think deeply
+              and connect with art and objects. She is the creator of the Thinking Museum®
+              Approach and the author of <em>The Art Engager</em>.
+            </p>
+            <ul class="service-list">
+              {
+                museumServices.map((service) => (
+                  <li>
+                    <strong>{service.title}.</strong> {service.text}
+                  </li>
+                ))
+              }
+            </ul>
+            <p class="practice-format">Available online, in person or in a hybrid format.</p>
+            <div class="practice-links">
+              <a class="button button-primary" href="https://thinkingmuseum.com">
+                Visit Thinking Museum
+                <svg viewBox="0 0 16 16" aria-hidden="true">
+                  <path
+                    d="M4 12 12 4M6 4h6v6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="practice-card practice-cloud">
+            <div class="practice-top">
+              <span class="practice-tag">For companies and engineering teams</span>
+              <svg class="practice-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <path
+                  d="M9 23h14a5 5 0 0 0 .8-9.94A7 7 0 0 0 10.2 11.3 5.5 5.5 0 0 0 9 23Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"></path>
+                <path
+                  d="M12.5 17.5h7M16 14v7"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"></path>
+              </svg>
+            </div>
+            <h3>Cloud infrastructure</h3>
+            <p class="practice-byline">Richard W. Bown · Platform &amp; DevOps engineer</p>
+            <p class="practice-copy">
+              Richard is a senior platform and DevOps engineer with thirty years in
+              software development, infrastructure and delivery. He works hands-on across
+              AWS, Azure, private cloud and hybrid estates, with security and reliability
+              first.
+            </p>
+            <ul class="service-list">
+              {
+                cloudServices.map((service) => (
+                  <li>
+                    <strong>{service.title}.</strong> {service.text}
+                  </li>
+                ))
+              }
+            </ul>
+            <p class="practice-format">
+              Consulting, contract work and interim roles, remote or on site.
+            </p>
+            <div class="practice-links">
+              <a class="button button-primary" href="https://richardwbown.com">
+                Visit Richard W. Bown
+                <svg viewBox="0 0 16 16" aria-hidden="true">
+                  <path
+                    d="M4 12 12 4M6 4h6v6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="wrap">
+        <div class="about-grid">
+          <div class="about-intro">
+            <p class="eyebrow">About Tulipesque</p>
+            <h2>Advisory, consultancy and training with a human centre.</h2>
+            <p>
+              Tulipesque VOF is a Dutch company with a British heart. We provide advisory,
+              consultancy and training for museums and commercial organisations.
+            </p>
+            <p>
+              We are registered with the Dutch Chamber of Commerce under number
+              <strong>71793542</strong>.
+            </p>
+          </div>
+          <div class="values">
+            <h3 class="values-title">What we stand for</h3>
+            <ul class="values-list">
+              {
+                values.map((value) => (
+                  <li>
+                    <span class="value-name">{value.name}</span>
+                    <span class="value-text">{value.text}</span>
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <div class="section-head section-head-dark">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's talk about your project.</h2>
+          <p class="section-lead">
+            Reach out to the person whose work matches your question.
+          </p>
+        </div>
+        <div class="contact-grid">
+          <article class="contact-card">
+            <p class="contact-role">Museum consulting</p>
+            <h3>Claire Bown</h3>
+            <p class="contact-copy">
+              Training, consulting and speaking for museums, galleries and cultural
+              organisations.
+            </p>
+            <ul class="contact-links">
+              <li>
+                <a href="mailto:claire@thinkingmuseum.com">claire@thinkingmuseum.com</a>
+              </li>
+              <li><a href="https://thinkingmuseum.com">thinkingmuseum.com</a></li>
+              <li>
+                <a href="https://www.linkedin.com/in/clairebown/">LinkedIn</a>
+              </li>
+            </ul>
+          </article>
+          <article class="contact-card">
+            <p class="contact-role">Cloud infrastructure</p>
+            <h3>Richard W. Bown</h3>
+            <p class="contact-copy">
+              Platform engineering, DevOps, cloud automation and interim leadership.
+            </p>
+            <ul class="contact-links">
+              <li><a href="https://richardwbown.com">richardwbown.com</a></li>
+              <li>
+                <a href="https://www.linkedin.com/in/richard-bown/">LinkedIn</a>
+              </li>
+              <li>
+                <a href="https://bsky.app/profile/bownie.bsky.social">Bluesky</a>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <svg class="footer-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path
+            d="M32 41c-9 0-16-7-16-16V13c6 0 12 4 16 10 4-6 10-10 16-10v12c0 9-7 16-16 16Z"
+            fill="currentColor"></path>
+          <path
+            d="M32 41v15"
+            stroke="currentColor"
+            stroke-width="3"
+            stroke-linecap="round"
+            opacity="0.55"></path>
+        </svg>
+        <span>Tulipesque VOF</span>
+      </div>
+      <p class="footer-meta">
+        &copy; 2020&ndash;2026 Tulipesque VOF &middot; Chamber of Commerce (KvK) 71793542
+      </p>
+    </div>
+  </footer>
+</BaseLayout>
